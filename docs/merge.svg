@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="380" viewBox="0 0 1080 380" role="img" aria-labelledby="title">
+<title id="title">An amber edit from the desk and a blue edit from the booth survive a reconnect. A reviewer chooses a transition between them.</title>
+<rect width="1080" height="380" rx="22" fill="#132229"/>
+<g font-family="Helvetica, Arial, sans-serif" fill="#eef7fa">
+<text x="46" y="64" font-size="32" font-weight="bold">SwiftSync</text>
+<text x="1030" y="60" font-size="15" text-anchor="end" fill="#89b6bd" letter-spacing="3">REHEARSAL  /  SCENE 04</text>
+<path d="M46 88H1032" stroke="#34515a"/>
+<g stroke="#618992" fill="none" stroke-width="2.5">
+<path d="M182 224C235 224 215 159 267 159M182 224C235 224 215 289 267 289"/>
+<path d="M440 159C487 159 479 224 530 224M440 289C487 289 479 224 530 224M713 224H790"/>
+</g>
+<rect x="46" y="189" width="136" height="70" rx="16" fill="#eef7fa"/>
+<rect x="267" y="123" width="173" height="72" rx="16" fill="#ffbf77"/>
+<rect x="267" y="253" width="173" height="72" rx="16" fill="#87c3fb"/>
+<rect x="530" y="189" width="183" height="70" rx="16" fill="#324551"/>
+<rect x="790" y="189" width="242" height="70" rx="16" fill="#95e4c1"/>
+<g font-size="20" fill="#132229" text-anchor="middle" font-weight="bold">
+<text x="114" y="231">White</text>
+<text x="353" y="167">Amber</text>
+<text x="353" y="297">Blue</text>
+<text x="621" y="231" fill="#eef7fa">Blue + Amber</text>
+<text x="911" y="231">Blue fading to amber</text>
+</g>
+<g font-size="15" fill="#bdd5db" text-anchor="middle">
+<text x="114" y="173">Shared cue</text>
+<text x="353" y="220">Desk offline</text>
+<text x="353" y="349">Booth offline</text>
+<text x="621" y="173">Both retained</text>
+<text x="911" y="173">Reviewed together</text>
+<text x="621" y="288">Sound merges automatically</text>
+</g></g></svg>

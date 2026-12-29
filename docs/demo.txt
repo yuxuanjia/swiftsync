@@ -1,0 +1,5 @@
+01  Shared     Both stations see White
+02  Offline    Desk and booth keep editing independently
+03  Relaunch   Desk restored Amber from disk
+04  Merge      Lights await review (Blue + Amber), sound merged (Rain)
+05  Agreed     Blue fading to amber · Rain
